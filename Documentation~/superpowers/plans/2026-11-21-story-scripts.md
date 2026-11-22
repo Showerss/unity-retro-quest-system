@@ -8,7 +8,7 @@
 
 **Tech Stack:** Unity 6000.6.7f1, C#, UnityEditor.AssetImporters.ScriptedImporter, NUnit (com.unity.test-framework 1.8.0).
 
-**Spec:** `docs/superpowers/specs/2026-11-21-story-scripts-design.md`
+**Spec:** `Documentation~/superpowers/specs/2026-11-21-story-scripts-design.md`
 
 ## Global Constraints
 
