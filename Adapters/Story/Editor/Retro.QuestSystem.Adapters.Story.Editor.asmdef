@@ -1,0 +1,24 @@
+{
+    "name": "Retro.QuestSystem.Adapters.Story.Editor",
+    "rootNamespace": "Retro.QuestSystem.Story.Editor",
+    "references": [
+        "Retro.QuestSystem.Adapters.Story",
+        "Retro.QuestSystem",
+        "Retro.Dialogue",
+        "Retro.Dialogue.Adapters.QuestSystem",
+        "Retro.Inventory"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "defineConstraints": [
+        "RETRO_STORY_DIALOGUE",
+        "RETRO_STORY_INVENTORY",
+        "RETRO_STORY_FPC"
+    ],
+    "versionDefines": [
+        { "name": "com.retro.dialogue", "expression": "", "define": "RETRO_STORY_DIALOGUE" },
+        { "name": "com.retro.inventory", "expression": "", "define": "RETRO_STORY_INVENTORY" },
+        { "name": "com.firstperson.controller", "expression": "", "define": "RETRO_STORY_FPC" }
+    ]
+}

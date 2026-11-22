@@ -4,6 +4,7 @@
     "references": [
         "Retro.QuestSystem",
         "Retro.QuestSystem.Adapters.Story",
+        "Retro.QuestSystem.Adapters.Story.Editor",
         "Retro.Dialogue",
         "Retro.Dialogue.Adapters.QuestSystem",
         "Retro.Inventory"
