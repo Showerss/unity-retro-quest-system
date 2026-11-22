@@ -51,6 +51,15 @@ namespace Retro.QuestSystem
         public event Action<QuestObjective> OnObjectiveUpdated;
         public event Action<QuestObjective> OnObjectiveCompleted;
 
+        /// <summary>Raised when any manager finishes a quest. Static so listeners outlive scene and manager changes.</summary>
+        public static event Action<QuestDefinition> AnyQuestCompleted;
+
+        internal static void RaiseAnyQuestCompleted(QuestDefinition quest) => AnyQuestCompleted?.Invoke(quest);
+
+        // Static state survives play mode when domain reload is off, so start every run clean.
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+        private static void ResetStaticEvents() => AnyQuestCompleted = null;
+
         private void Awake()
         {
             if (Instance != null && Instance != this)
@@ -218,6 +227,7 @@ namespace Retro.QuestSystem
         private IEnumerator HandleQuestCompletionRoutine(QuestDefinition completedQuest)
         {
             OnQuestCompleted?.Invoke(completedQuest);
+            RaiseAnyQuestCompleted(completedQuest);
 
             yield return new WaitForSeconds(1.2f);
 

@@ -1,0 +1,27 @@
+{
+    "name": "Retro.QuestSystem.Story.Tests",
+    "rootNamespace": "Retro.QuestSystem.Story.Tests",
+    "references": [
+        "Retro.QuestSystem",
+        "Retro.QuestSystem.Adapters.Story",
+        "Retro.Dialogue",
+        "Retro.Dialogue.Adapters.QuestSystem",
+        "Retro.Inventory"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "defineConstraints": [
+        "RETRO_STORY_DIALOGUE",
+        "RETRO_STORY_INVENTORY",
+        "RETRO_STORY_FPC"
+    ],
+    "versionDefines": [
+        { "name": "com.retro.dialogue", "expression": "", "define": "RETRO_STORY_DIALOGUE" },
+        { "name": "com.retro.inventory", "expression": "", "define": "RETRO_STORY_INVENTORY" },
+        { "name": "com.firstperson.controller", "expression": "", "define": "RETRO_STORY_FPC" }
+    ]
+}

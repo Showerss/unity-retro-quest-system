@@ -1,0 +1,28 @@
+{
+    "name": "Retro.QuestSystem.Adapters.Story",
+    "rootNamespace": "Retro.QuestSystem.Story",
+    "references": [
+        "Retro.QuestSystem",
+        "Retro.Dialogue",
+        "Retro.Dialogue.Adapters.QuestSystem",
+        "Retro.Inventory",
+        "FirstPersonController"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "RETRO_STORY_DIALOGUE",
+        "RETRO_STORY_INVENTORY",
+        "RETRO_STORY_FPC"
+    ],
+    "versionDefines": [
+        { "name": "com.retro.dialogue", "expression": "", "define": "RETRO_STORY_DIALOGUE" },
+        { "name": "com.retro.inventory", "expression": "", "define": "RETRO_STORY_INVENTORY" },
+        { "name": "com.firstperson.controller", "expression": "", "define": "RETRO_STORY_FPC" }
+    ],
+    "noEngineReferences": false
+}
