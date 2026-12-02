@@ -6,7 +6,8 @@
         "Retro.Dialogue",
         "Retro.Dialogue.Adapters.QuestSystem",
         "Retro.Inventory",
-        "FirstPersonController"
+        "Retro.Interaction",
+        "Retro.Player"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],
@@ -20,9 +21,21 @@
         "RETRO_STORY_FPC"
     ],
     "versionDefines": [
-        { "name": "com.retro.dialogue", "expression": "", "define": "RETRO_STORY_DIALOGUE" },
-        { "name": "com.retro.inventory", "expression": "", "define": "RETRO_STORY_INVENTORY" },
-        { "name": "com.firstperson.controller", "expression": "", "define": "RETRO_STORY_FPC" }
+        {
+            "name": "com.retro.dialogue",
+            "expression": "",
+            "define": "RETRO_STORY_DIALOGUE"
+        },
+        {
+            "name": "com.retro.inventory",
+            "expression": "",
+            "define": "RETRO_STORY_INVENTORY"
+        },
+        {
+            "name": "com.firstperson.controller",
+            "expression": "",
+            "define": "RETRO_STORY_FPC"
+        }
     ],
     "noEngineReferences": false
 }

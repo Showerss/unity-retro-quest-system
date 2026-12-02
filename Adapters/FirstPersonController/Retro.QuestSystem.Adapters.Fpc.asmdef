@@ -3,7 +3,9 @@
     "rootNamespace": "Retro.QuestSystem.Adapters",
     "references": [
         "Retro.QuestSystem",
-        "FirstPersonController"
+        "FirstPersonController",
+        "Retro.Interaction",
+        "Retro.Player"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],
